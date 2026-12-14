@@ -1,0 +1,6 @@
+{
+  "name": "Human Intelligence X",
+  "description": "Think Deeper. See Beyond. Plan Smarter. Low-bandwidth bilingual strategic reasoning and human intelligence workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
